@@ -7,8 +7,18 @@
   "music": "Curious marimba",
   "place": "Seafloor",
   "ready": true,
+  "caption": "No jaws, no backbone, and a bucket of slime as a weapon \ud83e\udee0",
+  "tags": [
+   "hagfish",
+   "deepsea",
+   "animalfacts",
+   "science",
+   "fyp"
+  ],
+  "when": "10d ago",
   "file": "videos/01-hagfish.mp4",
   "poster": "posters/01-hagfish.jpg",
+  "cover": "posters/01-hagfish-cover.jpg",
   "length": "1:08"
  },
  {
@@ -18,7 +28,16 @@
   "voice": "Samantha (US)",
   "music": "Playful plucks",
   "place": "Forest floor",
-  "ready": false
+  "ready": false,
+  "caption": "This beetle fires boiling spray 500 times a second \ud83d\udd25",
+  "tags": [
+   "bombardierbeetle",
+   "insects",
+   "animalfacts",
+   "nature",
+   "fyp"
+  ],
+  "when": "9d ago"
  },
  {
   "n": 3,
@@ -27,7 +46,16 @@
   "voice": "Daniel (British)",
   "music": "Adventure bells",
   "place": "Savanna",
-  "ready": false
+  "ready": false,
+  "caption": "A lion literally cannot bite through this \ud83d\udee1\ufe0f",
+  "tags": [
+   "pangolin",
+   "savanna",
+   "animalfacts",
+   "wildlife",
+   "fyp"
+  ],
+  "when": "8d ago"
  },
  {
   "n": 4,
@@ -36,7 +64,16 @@
   "voice": "Samantha (US)",
   "music": "Tense synth",
   "place": "Murky river",
-  "ready": false
+  "ready": false,
+  "caption": "860 volts\u2026 and it's not even an eel \u26a1",
+  "tags": [
+   "electriceel",
+   "amazon",
+   "animalfacts",
+   "science",
+   "fyp"
+  ],
+  "when": "7d ago"
  },
  {
   "n": 5,
@@ -45,7 +82,16 @@
   "voice": "Samantha (US)",
   "music": "Wintry celesta",
   "place": "Snowy forest",
-  "ready": false
+  "ready": false,
+  "caption": "It freezes solid every winter. Then it wakes up \ud83e\uddca",
+  "tags": [
+   "woodfrog",
+   "alaska",
+   "animalfacts",
+   "nature",
+   "fyp"
+  ],
+  "when": "6d ago"
  },
  {
   "n": 6,
@@ -54,7 +100,16 @@
   "voice": "Samantha (US)",
   "music": "Curious marimba",
   "place": "Mangrove creek",
-  "ready": false
+  "ready": false,
+  "caption": "This fish snipes bugs out of the air with water \ud83c\udfaf",
+  "tags": [
+   "archerfish",
+   "mangrove",
+   "animalfacts",
+   "fishtok",
+   "fyp"
+  ],
+  "when": "5d ago"
  },
  {
   "n": 7,
@@ -63,7 +118,16 @@
   "voice": "Moira (Irish)",
   "music": "Chill lo-fi",
   "place": "Kelp coast",
-  "ready": false
+  "ready": false,
+  "caption": "Up to a million hairs on a patch the size of a stamp \ud83e\udda6",
+  "tags": [
+   "seaotter",
+   "ocean",
+   "animalfacts",
+   "cuteanimals",
+   "fyp"
+  ],
+  "when": "4d ago"
  },
  {
   "n": 8,
@@ -72,7 +136,16 @@
   "voice": "Daniel (British)",
   "music": "Playful plucks",
   "place": "Forest tree",
-  "ready": false
+  "ready": false,
+  "caption": "20 headbutts a second and somehow no headache \ud83e\udeb5",
+  "tags": [
+   "woodpecker",
+   "birds",
+   "animalfacts",
+   "nature",
+   "fyp"
+  ],
+  "when": "3d ago"
  },
  {
   "n": 9,
@@ -81,7 +154,16 @@
   "voice": "Samantha (US)",
   "music": "Adventure bells",
   "place": "Rainforest",
-  "ready": false
+  "ready": false,
+  "caption": "Its tongue goes 0 to 60 in a hundredth of a second \ud83d\udc45",
+  "tags": [
+   "chameleon",
+   "rainforest",
+   "animalfacts",
+   "reptiles",
+   "fyp"
+  ],
+  "when": "2d ago"
  },
  {
   "n": 10,
@@ -90,6 +172,15 @@
   "voice": "Karen (Australian)",
   "music": "Curious marimba",
   "place": "Creek at dusk",
-  "ready": false
+  "ready": false,
+  "caption": "Wait for the twist at the end \ud83e\udd86",
+  "tags": [
+   "platypus",
+   "australia",
+   "animalfacts",
+   "weirdanimals",
+   "fyp"
+  ],
+  "when": "1d ago"
  }
 ]
